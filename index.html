@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ring Builder</title>
+    <style id="rb-preload-styles">
+      /* ── Ring Builder loading skeleton ──
+         Rendered instantly before JS parses.
+         React's createRoot().render() replaces all children automatically. */
+      .rb-skeleton {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 600px;
+        width: 100%;
+        font-family: system-ui, -apple-system, sans-serif;
+        color: #888;
+        gap: 16px;
+      }
+      .rb-spinner {
+        width: 36px;
+        height: 36px;
+        border: 3px solid #e5e7eb;
+        border-top-color: var(--gemtheon-primary, #7f5af0);
+        border-radius: 50%;
+        animation: rb-spin 0.7s linear infinite;
+      }
+      @keyframes rb-spin {
+        to { transform: rotate(360deg); }
+      }
+      .rb-skeleton-text {
+        font-size: 14px;
+        letter-spacing: 0.02em;
+      }
+    </style>
+    <script type="module" crossorigin src="/app.js"></script>
+    <link rel="modulepreload" crossorigin href="/chunks/vendor-C3P1O1B8.js">
+    <link rel="modulepreload" crossorigin href="/chunks/vendor-three-wt2jNSuo.js">
+    <link rel="stylesheet" crossorigin href="/style.css">
+  </head>
+  <body>
+    <div id="cdn-app">
+      <!-- Inline skeleton — visible instantly, replaced when React mounts -->
+      <div class="rb-skeleton">
+        <div class="rb-spinner"></div>
+        <div class="rb-skeleton-text">Loading Ring Builder...</div>
+      </div>
+    </div>
+  </body>
+</html>
